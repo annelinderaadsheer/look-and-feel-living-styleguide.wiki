@@ -15,3 +15,20 @@ We hebben voor deze opdracht inspiratie opgedaan voor een layout, en zo hoe we k
  
 ![3c2cb8f80d2baae809df889bd5d637fc](https://github.com/annelinderaadsheer/look-and-feel-living-styleguide/assets/144004885/d7df9763-d9a1-4d76-bda5-6e4a1bf5c3dc)
 
+Inspiratie op [Decathlon](https://www.decathlon.design/726f8c765/p/860e14-typography/b/6606cc), wij vinden dit een goede inspiratie bron omdat zij makkelijk weergeven hoe iets is. Lekker overzichtelijk = gebruiksvriendelijk.
+
+<img width="858" alt="Screenshot 2023-11-15 at 11 36 15" src="https://github.com/annelinderaadsheer/look-and-feel-living-styleguide/assets/144008464/6a9d5a8a-b45f-4abc-9532-88615c110b60">
+
+<img width="863" alt="Screenshot 2023-11-15 at 11 35 24" src="https://github.com/annelinderaadsheer/look-and-feel-living-styleguide/assets/144008464/336ebd0d-4cb4-4ae7-9c82-40de8c5157e4">
+
+### Overige inspiratie:
+
+<img width="342" alt="Screenshot 2023-11-15 at 11 34 48" src="https://github.com/annelinderaadsheer/look-and-feel-living-styleguide/assets/144008464/245c9ec6-a8d6-4d3c-999c-13f03f98bec8">
+
+<img width="356" alt="Screenshot 2023-11-15 at 11 34 31" src="https://github.com/annelinderaadsheer/look-and-feel-living-styleguide/assets/144008464/82b873a0-464c-492e-87aa-1e3a881986d2">
+
+<img width="1005" alt="Screenshot 2023-11-15 at 11 33 55" src="https://github.com/annelinderaadsheer/look-and-feel-living-styleguide/assets/144008464/e298dc6f-3e19-4647-bf7d-7336a5daa0cd">
+
+<img width="1049" alt="Screenshot 2023-11-15 at 11 33 21" src="https://github.com/annelinderaadsheer/look-and-feel-living-styleguide/assets/144008464/a91fae41-a0d8-49a6-a3d1-f9022987b8ed">
+
+
